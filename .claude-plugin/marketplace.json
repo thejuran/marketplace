@@ -7,19 +7,23 @@
   "plugins": [
     {
       "name": "vibe-check",
-      "source": "git-subdir",
-      "url": "https://github.com/thejuran/vibe-check.git",
-      "path": "plugins/vibe-check",
-      "ref": "main",
-      "description": "Vibe-check your diff before you commit. AI-powered parallel code review for your uncommitted changes."
+      "description": "Vibe-check your diff before you commit. AI-powered parallel code review for your uncommitted changes.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thejuran/vibe-check.git",
+        "path": "plugins/vibe-check",
+        "ref": "main"
+      }
     },
     {
       "name": "phi-compli",
-      "source": "git-subdir",
-      "url": "https://github.com/thejuran/phi-compli.git",
-      "path": "plugins/phi-compli",
-      "ref": "main",
-      "description": "Audit a codebase for PHI exposure and HIPAA Security Rule technical-safeguard gaps, then produce a plain-language report with concrete Claude Code fixes — built for the non-engineer physician who builds and runs his own clinical tools."
+      "description": "Audit a codebase for PHI exposure and HIPAA Security Rule technical-safeguard gaps, then produce a plain-language report with concrete Claude Code fixes — built for the non-engineer physician who builds and runs his own clinical tools.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thejuran/phi-compli.git",
+        "path": "plugins/phi-compli",
+        "ref": "main"
+      }
     }
   ]
 }
